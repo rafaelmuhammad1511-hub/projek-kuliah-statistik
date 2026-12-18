@@ -1,0 +1,23 @@
+HASIL PENGUJIAN HIPOTESIS - Hash Table vs Binary Search
+n pasangan = 30 | alpha = 0.05 | H0: mu_hash >= mu_binary | H1: mu_hash < mu_binary
+
+[1] Uji asumsi
+                   Data       W  p_value            Kesimpulan
+Selisih (Binary - Hash)  0.7762   0.0000          Tidak normal
+             Hash Table  0.9216   0.0295          Tidak normal
+          Binary Search  0.7325   0.0000          Tidak normal
+  Levene Hash vs Binary 11.3218   0.0014 Varians tidak homogen
+Catatan: asumsi paired t-test = normalitas SELISIH; Levene hanya informasi tambahan.
+
+[2] Paired t-test: mean Hash=1.2617 | Binary=13.6507 | mean selisih=12.3890 | SD=3.1340 | SE=0.57218
+t = -21.6523 | df = 29 | t-kritis = -1.6991 | p = 9.448e-20 | CI95 selisih = [11.2188 ; 13.5592] ms
+
+[3] Wilcoxon Signed-Rank: W = 0.0 | p = 9.313e-10
+
+[4] Effect size: Cohen's dz = 3.953 (sangat besar) | d (pooled) = 5.720 (sangat besar)
+Penurunan waktu = 90.76% | speedup Hash vs Binary = 10.82x | Hash vs Linear = 9079x | Binary vs Linear = 839x
+Per pencarian: Hash = 0.126 us | Binary = 1.365 us
+
+[5] Keputusan: selisih TIDAK normal -> uji utama = Wilcoxon Signed-Rank (p = 9.313e-10)
+=> TOLAK H0 pada alpha = 0.05.
+Interpretasi: ada bukti statistik bahwa rata-rata waktu Hash Table lebih rendah daripada Binary Search.
