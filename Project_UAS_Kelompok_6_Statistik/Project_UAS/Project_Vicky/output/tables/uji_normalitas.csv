@@ -1,0 +1,5 @@
+Data,W,p_value,Kesimpulan
+Selisih (Binary - Hash),0.7762,0.0,Tidak normal
+Hash Table,0.9216,0.0295,Tidak normal
+Binary Search,0.7325,0.0,Tidak normal
+Levene Hash vs Binary,11.3218,0.0014,Varians tidak homogen
