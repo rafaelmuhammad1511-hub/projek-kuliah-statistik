@@ -1,0 +1,3 @@
+Uji,Statistik,df,Nilai_kritis,p_value,Keputusan
+Paired t-test (satu arah kiri),-21.6522768216479,29,-1.6991270265334977,9.448145549026874e-20,Tolak H0
+Wilcoxon Signed-Rank (satu arah),0.0,-,-,9.313225746154785e-10,Tolak H0
